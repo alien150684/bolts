@@ -1,0 +1,4 @@
+cadquery==2.6.1
+ezdxf==1.4.2
+pandas==3.0.0
+python-minifier==3.2.0
